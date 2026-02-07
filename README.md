@@ -23,7 +23,7 @@ Our dataset contains information on over 12,000 residential properties in Brazil
  ###  Results and Analysis
 1. Distribution of Home Prices by Region 
 
-<img src="images/price.png" alt="Distribution_of_Home_Prices" width="1100" height="400">
+<img src="images\price.png" alt="year" width="1100" height="400">
 
 The regional price distribution reveals a clear economic hierarchy, with the Southeast leading as the most expensive market at over $200,000 due to high demand in hubs like São Paulo. While the South, Northeast, and North maintain consistent averages between $180,000 and $190,000, the Central-West emerges as the most affordable entry point, with mean prices sitting just under $180,000. This ~15% valuation gap underscores the significant premium associated with Brazil's primary economic centers.
 
